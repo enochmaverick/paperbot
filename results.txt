@@ -1,1 +1,2 @@
-Paper trades: 4
+Paper trades: 5
+1h: 4 graded, win rate 25%, avg return -71.8%
