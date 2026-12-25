@@ -1,3 +1,3 @@
-Paper trades: 152
-1h: 150 graded, win rate 15%, avg return -52.6%
-24h: 142 graded, win rate 10%, avg return -76.6%
+Paper trades: 155
+1h: 152 graded, win rate 16%, avg return -52.1%
+24h: 146 graded, win rate 10%, avg return -76.7%
