@@ -153,7 +153,10 @@
 {"t": 1798163265.6445482, "mint": "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump", "score": 72, "entry": 6.155e-05, "p1h": 1.374e-06}
 {"t": 1798163266.1285915, "mint": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump", "score": 80, "entry": 0.0005013, "p1h": 1.262e-06}
 {"t": 1798163276.9646544, "mint": "3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump", "score": 87, "entry": 6.935e-05, "p1h": 7.241e-05}
-{"t": 1798186309.1286354, "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump", "score": 70, "entry": 0.0001048}
-{"t": 1798186312.2546093, "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump", "score": 85, "entry": 0.000544}
-{"t": 1798186312.5877032, "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump", "score": 100, "entry": 0.000202}
-{"t": 1798186312.9159877, "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump", "score": 80, "entry": 0.000475}
+{"t": 1798186309.1286354, "mint": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump", "score": 70, "entry": 0.0001048, "p1h": 1.634e-06}
+{"t": 1798186312.2546093, "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump", "score": 85, "entry": 0.000544, "p1h": 0.0008805}
+{"t": 1798186312.5877032, "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump", "score": 100, "entry": 0.000202, "p1h": 8.065e-05}
+{"t": 1798186312.9159877, "mint": "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump", "score": 80, "entry": 0.000475, "p1h": 0.0004584}
+{"t": 1798213630.0568528, "mint": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump", "score": 72, "entry": 4.562e-05}
+{"t": 1798213631.0013356, "mint": "9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump", "score": 72, "entry": 9.759e-05}
+{"t": 1798213636.7117167, "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump", "score": 85, "entry": 0.0009243}
