@@ -163,13 +163,13 @@
 {"t": 1798232150.999196, "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump", "score": 85, "entry": 0.0002229, "p1h": 0.0001843, "p24h": 1.353e-06}
 {"t": 1798232154.6346517, "mint": "C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump", "score": 72, "entry": 0.000102, "p1h": 1.176e-06, "p24h": 1.159e-06}
 {"t": 1798232155.4952302, "mint": "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump", "score": 90, "entry": 0.0001611, "p1h": 0.0001306, "p24h": 1.288e-06}
-{"t": 1798268197.1027412, "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump", "score": 87, "entry": 6.954e-05, "p1h": 0.0001898}
+{"t": 1798268197.1027412, "mint": "8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump", "score": 87, "entry": 6.954e-05, "p1h": 0.0001898, "p24h": 7.833e-05}
 {"t": 1798293478.4568925, "mint": "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump", "score": 87, "entry": 0.000211, "p1h": 7.647e-05}
 {"t": 1798310490.4621418, "mint": "Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump", "score": 87, "entry": 0.0001125, "p1h": 1.445e-06}
 {"t": 1798310492.3652282, "mint": "FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump", "score": 87, "entry": 0.0001473, "p1h": 1.396e-06}
 {"t": 1798310493.3141727, "mint": "9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump", "score": 87, "entry": 0.0001815, "p1h": 1.916e-05}
 {"t": 1798324105.1434572, "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump", "score": 85, "entry": 0.0004944, "p1h": 0.001196}
 {"t": 1798324107.0996816, "mint": "BgHCnHmCWa9hsC9s9LaBuVCoLv36wNp2FRp57V3vpump", "score": 85, "entry": 0.0004944, "p1h": 1.234e-06}
-{"t": 1798336078.9183486, "mint": "J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump", "score": 75, "entry": 0.0003657}
-{"t": 1798336079.7717106, "mint": "E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm", "score": 70, "entry": 0.0001667}
-{"t": 1798336082.8225403, "mint": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump", "score": 100, "entry": 0.0003325}
+{"t": 1798336078.9183486, "mint": "J4xm84fQQQMCERxBxsZE6dL7shHStJUSFb3vtfdpump", "score": 75, "entry": 0.0003657, "p1h": 1.201e-06}
+{"t": 1798336079.7717106, "mint": "E3VtA56AVuYc24SXGbaAMHaGx8WWoScAzf3VWCC8swrm", "score": 70, "entry": 0.0001667, "p1h": 9.544e-05}
+{"t": 1798336082.8225403, "mint": "AVfNgKUS5KodtnvyoodW76veveb7nDS2EkiAsGQRpump", "score": 100, "entry": 0.0003325, "p1h": 1.224e-06}
